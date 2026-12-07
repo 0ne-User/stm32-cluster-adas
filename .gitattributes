@@ -1,0 +1,14 @@
+﻿# 统一换行符，避免 Windows/Linux 差异
+* text=auto eol=lf
+
+# 源码
+*.c    text
+*.h    text
+*.md   text
+*.py   text
+
+# 二进制
+*.jpg  binary
+*.png  binary
+*.hex  binary
+*.axf  binary

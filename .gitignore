@@ -1,0 +1,38 @@
+# ---- Keil ----
+*.uvguix.*
+*.uvoptx
+*.scvd
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.axf
+*.hex
+*.bin
+*.map
+*.htm
+*.lnp
+*.dep
+*.crf
+*.o
+*.d
+*.lst
+*.build_log.htm
+build.log
+
+# ---- CubeMX ----
+*.bak
+*.bak2
+*.bak3
+*.bak4
+*_ioc.bak
+.settings/
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Python ----
+__pycache__/
+*.pyc
