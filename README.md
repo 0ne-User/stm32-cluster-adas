@@ -9,8 +9,8 @@
 
 **双板实机验证，不是仿真。**
 
-> **项目状态**：显示、CAN 通信、UDS 诊断、故障管理已完成并实机验证；
-> 倒车影像（OV2640）和防撞预警（FCW）开发中。
+> **项目状态**：显示、CAN 通信、UDS 诊断、故障管理、超声波测距、
+> OV2640 倒车影像（含倒车辅助线）已完成并实机验证；防撞预警（FCW）开发中。
 
 ![仪表界面](assets/cluster.jpg)
 
@@ -157,7 +157,11 @@ stm32-cluster-adas/
 
 - [架构说明](docs/architecture.md) — 系统框图、数据流、CAN 矩阵、UDS 服务表
 - [踩坑记录](docs/pitfalls.md) — 9 个真实问题的根因和解决
+- [问题与解决汇总](docs/troubleshooting.md) — 全项目问题总表（显示/CAN/摄像头/RVC/测距/按钮）
+- [摄像头调试记录](docs/camera-debug-20261217.md) — OV2640 从像素全错到直插正常
+- [摄像头调试总结](docs/camera-debug-summary-20261217.md)
 - [演示脚本](docs/demo.md) — 3 分钟演示流程 + 面试问答准备
+- [开发工作流](workflow/README.md) — 面向可构建 Keil 工程的 AI 编码闭环（构建、烧录门禁、证据、串口）
 
 ---
 
